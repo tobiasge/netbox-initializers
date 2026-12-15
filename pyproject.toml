@@ -31,7 +31,7 @@ path = "src/netbox_initializers/version.py"
 dev = [
     "ruff==0.17.7",
     "yamllint>=1.35.0",
-    "netbox==4.7.6",
+    "netbox==4.7.7",
     "pytest==9.2.0",
 ]
 
